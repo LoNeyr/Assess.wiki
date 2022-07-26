@@ -17,7 +17,7 @@ Ce Wiki couvre l'utilisation et le fonctionnement de ASSESS. Vous y trouverez le
 4. [_Utility Assessments_](https://github.com/LoNeyr/Assess/wiki/4.-Utility-Assessment)
 5. [_Scaling Constants_](https://github.com/LoNeyr/Assess/wiki/5.-Scaling-Constants)
 6. [_Settings_](https://github.com/LoNeyr/Assess/wiki/6.-Settings)
-7. [_Ressources et contributions_](tempo)
+7. [_Ressources et contributions_](1.tempo)
 
 
 
