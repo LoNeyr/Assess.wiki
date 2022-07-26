@@ -5,6 +5,16 @@
 Assess est un outil d'aide à la **P**rise de **D**écision dans l'**I**ncertain (**PDI**).\
 Il vise à faciliter l'encodage d'attributs et de leurs utilités spécifiques, afin de quantifier l'**aversion au risque** d'un décideur.
 
+## Accès à Assess
+
+### L'application Web
+
+L'application Web **Assess** est accessible à l'adresse suivante : [_Assess_](https://assess-online-sandbox.herokuapp.com/)
+
+### Le container
+
+Le container de Assess est hébergé chez Heroku à l'adresse suivante : [_Heroku Assess_](https://dashboard.heroku.com/apps/assess-online-sandbox)
+
 ***
 
 ## Plan du Wiki
