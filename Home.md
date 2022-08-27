@@ -3,7 +3,8 @@
 ## Présentation du projet
 
 Assess est un outil d'aide à la **P**rise de **D**écision dans l'**I**ncertain (**PDI**).\
-Il vise à faciliter l'encodage d'attributs et de leurs utilités spécifiques, afin de quantifier l'**aversion au risque** d'un décideur.
+Il vise à faciliter l'encodage d'attributs et de leurs utilités spécifiques, afin de quantifier l'**aversion au risque** d'un décideur.\
+Son développement continu est assuré par des étudiants de **l'ENSAM**, sous la supervision de M. Marc LASSAGNE .([_mail_](mailto:marc.lassagne@ensam.eu) : marc.lassagne@ensam.eu)
 
 ## Accès à Assess
 
