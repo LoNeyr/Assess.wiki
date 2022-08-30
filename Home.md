@@ -1,4 +1,4 @@
-# Bienvenu sur ce Wiki ASSESS
+# Bienvenue sur ce Wiki ASSESS
 
 ## Présentation du projet
 
